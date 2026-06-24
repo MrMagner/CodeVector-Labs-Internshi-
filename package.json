@@ -1,0 +1,24 @@
+{
+  "name": "product-browser-api",
+  "version": "1.0.0",
+  "description": "A fast, cursor-paginated product browsing API with 200K products",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": ["pagination", "keyset", "cursor", "products"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.3",
+    "pg-copy-streams": "^6.0.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

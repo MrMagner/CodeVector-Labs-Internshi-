@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse 200,000+ products with fast cursor-based pagination and category filtering">
+  <title>Product Browser — CodeVector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ── Header ─────────────────────────────────────────────────── -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <h1>Product Browser</h1>
+        <!-- </div>
+      <p class="subtitle">200K+ products · Cursor-paginated · Newest first</p>
+    </div> -->
+  </header>
+
+  <!-- ── Toolbar ────────────────────────────────────────────────── -->
+  <section class="toolbar">
+    <div class="toolbar-inner">
+      <div class="filter-group">
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+          <option value="">All Categories</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="page-size">Per page</label>
+        <select id="page-size">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
+      </div>
+      <div class="stats" id="stats">
+        <span class="stats-badge" id="loaded-count">0 loaded</span>
+        <span class="stats-badge" id="response-time"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Product Grid ───────────────────────────────────────────── -->
+  <main class="container">
+    <div class="product-grid" id="product-grid">
+      <!-- Products injected by JS -->
+    </div>
+
+    <!-- Loading skeleton -->
+    <div class="skeleton-grid" id="skeleton-loader" style="display: none;">
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+    </div>
+
+    <!-- Load more -->
+    <div class="load-more-wrapper" id="load-more-wrapper" style="display: none;">
+      <button class="btn-load-more" id="btn-load-more">
+        Load More
+        <span class="btn-arrow">↓</span>
+      </button>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state" style="display: none;">
+      <span class="empty-icon">📦</span>
+      <p>No products found</p>
+    </div>
+  </main>
+
+  <!-- ── Footer ─────────────────────────────────────────────────── -->
+  <!-- <footer class="footer">
+    <p>Built with cursor-based pagination · No OFFSET, no duplicates, no skips</p>
+  </footer> -->
+
+  <script src="app.js"></script>
+</body>
+
+</html>
